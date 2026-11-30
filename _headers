@@ -1,0 +1,8 @@
+/portfolio.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-store
+  X-Robots-Tag: noindex
+
+/thumbs/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Robots-Tag: noindex

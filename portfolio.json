@@ -1,0 +1,63 @@
+{
+  "filters": [
+    "Health & Medical",
+    "Storytelling",
+    "Brand & Growth"
+  ],
+  "items": [
+    {
+      "id": "zero-downside-ghk-cu",
+      "title": "The Zero Downside — GHK-Cu Health Edit",
+      "niche": "Health & Medical",
+      "mediaType": "youtube-long",
+      "source": "9X4WFQslGgI",
+      "aspect": "16:9",
+      "thumbnail": "thumbs/zero-downside-ghk-cu.jpg"
+    },
+    {
+      "id": "weight-loss-maintenance-horizontal",
+      "title": "Weight Loss Maintenance — Talking-Head Documentary Edit",
+      "niche": "Health & Medical",
+      "mediaType": "local",
+      "source": "assets/videos/weight-loss-maintenance-horizontal.mp4",
+      "aspect": "16:9",
+      "thumbnail": "thumbs/weight-loss-maintenance-horizontal.jpg"
+    },
+    {
+      "id": "reverse-prediabetes-vertical",
+      "title": "Reverse Prediabetes — Before & After Edit (Vertical)",
+      "niche": "Health & Medical",
+      "mediaType": "youtube-short",
+      "source": "UJXxYSV2rRo",
+      "aspect": "9:16",
+      "thumbnail": "thumbs/reverse-prediabetes-vertical.jpg"
+    },
+    {
+      "id": "health-podcast-trailer",
+      "title": "Health & Wellness Podcast Trailer",
+      "niche": "Health & Medical",
+      "mediaType": "youtube-long",
+      "source": "J5N0VNp_bzs",
+      "aspect": "16:9",
+      "thumbnail": "thumbs/dr-amen-health-podcast-trailer.jpg"
+    },
+    {
+      "id": "skills-reel-saas",
+      "title": "Skills Reel — What I Bring to Your Channel",
+      "niche": "Brand & Growth",
+      "mediaType": "youtube-short",
+      "source": "Sxr3zFNbacs",
+      "aspect": "9:16",
+      "thumbnail": "thumbs/skills-reel-saas.jpg"
+    },
+    {
+      "id": "poker-hand-documentary",
+      "title": "The Greatest Bluff in Poker History — Documentary Edit",
+      "niche": "Storytelling",
+      "mediaType": "youtube-short",
+      "source": "IgJsyQVWDWk",
+      "aspect": "9:16",
+      "thumbnail": "thumbs/poker-hand-documentary.jpg"
+    }
+  ]
+}
